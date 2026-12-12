@@ -122,8 +122,9 @@ This project demonstrates the difference between telemetry ingestion, windowed p
 ## Video demonstration
 [Video demonstration on YouTube](https://youtu.be/J2ByLXnb094)
 
-## AI tools disclosure
-**Tool:** ChatGPT. **Purpose:** architecture guidance, code generation, troubleshooting, SQL, CLI commands, documentation, diagram and screenshot organization. **Extent:** ChatGPT drafted the simulator, SQL, dashboard code and documentation; Justin executed Azure and Ubuntu commands, configured resources and permissions, tested the pipeline, captured evidence and deployed the application. The student must review, adapt and understand the generated material before submission, and independently explain the implementation. No actual sensor measurements were used.
+## AI Tools Disclosure
+
+I used ChatGPT to help me with complex tasks in the Azure portal and on GitHub, including troubleshooting and publishing the project. It generated drafts of the code, SQL query and documentation. I configured the Azure resources, deployed the dashboard and tested the pipeline.
 
 ## References
 - [Course assignment](https://github.com/ramymohamed10/26F_CST8916_Final_Project_Assignment)
