@@ -1,7 +1,7 @@
 # Project Repository Links
 
 **Student:** Justin Aroga  
-**Course:** CST8916
+**Student ID:** 041-290-562  
 **Course:** CST8916 – Remote Data and Real-time Applications, Fall 2026
 
 | Repository | URL | Purpose |

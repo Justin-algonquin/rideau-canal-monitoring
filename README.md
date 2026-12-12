@@ -1,6 +1,7 @@
 # Rideau Canal Skateway — Real-time Monitoring System
 
-Justin Aroga · CST8916
+Justin Aroga · CST8916  
+**Student ID:** 041-290-562  
 **CST8916 – Remote Data and Real-time Applications | Fall 2026**
 
 ## Project overview and scenario
